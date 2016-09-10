@@ -22,4 +22,10 @@ Within WebContent, we have the WEB-INF directory, whithin is a hidden directory 
 Integrated into the WEB-INF folder, we have the lib directory, which possess all the necessary libraries to implement our project.
 
 1. Create a Servlet: Starting our appointment
-We can create new package in our project, it will be called br.com.thiago.gerenciador.web. And within that package, we'll create a class called BuscaEmpresa
+We can create new package in our project, it will be called br.com.thiago.gerenciador.web. And within that package, we'll create a class called BuscaEmpresa.
+
+Extends Class BuscaEmpresa. See:
+`public class BuscaEmpresa extends HttpServlet`
+
+1. doGet Method
+Now with our extended class
