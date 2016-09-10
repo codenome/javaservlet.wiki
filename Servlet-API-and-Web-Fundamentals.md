@@ -20,3 +20,6 @@ But why did Tomcat Server search these files?
 Within WebContent, we have the WEB-INF directory, whithin is a hidden directory of our application. In the words, we will not be able to access via URI, but within that directory we have a web.xml file, where, which contains the file that start our project, namely, Tomcat search index.jsp or index.html files.
 
 Integrated into the WEB-INF folder, we have the lib directory, which possess all the necessary libraries to implement our project.
+
+1. Create a Servlet: Starting our appointment
+We can create new package in our project, it will be called br.com.thiago.gerenciador.web. And within that package, we'll create a class called BuscaEmpresa
