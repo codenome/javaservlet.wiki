@@ -1,0 +1,13 @@
+In this topic  we will address issues such as:
+
+ 1.  Tomcat instalation
+ 1.  Configuration web project
+ 1.  Create servlet
+ 1.  How does an HTML page and WebContent folder
+ 1.  Lib Folder
+ 1.  Receive client parameter and receive data from te server
+
+1. Tomcat Instalation
+In this project we use Tomcat 7.0 or higher in order for the project to be executed locally at the address localhost:8080.
+
+1. This project is based in the _Alura Course_. <a href="https://drive.google.com/open?id=0Bwx6Ti36NEruQmpPZkk1UUNOSTQ">You can download this link</a>.
