@@ -24,7 +24,7 @@ Integrated into the WEB-INF folder, we have the lib directory, which possess all
 1. Create a Servlet: Starting our appointment
 We can create new package in our project, it will be called br.com.thiago.gerenciador.web. And within that package, we'll create a class called BuscaEmpresa.
 
-Extends Class BuscaEmpresa. See:
+Extends Class BuscaEmpresa. See: <br>
 `public class BuscaEmpresa extends HttpServlet`
 
 1. doGet Method
