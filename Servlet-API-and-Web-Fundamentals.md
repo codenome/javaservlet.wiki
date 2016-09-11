@@ -27,5 +27,17 @@ We can create new package in our project, it will be called br.com.thiago.gerenc
 ## Extends Class BuscaEmpresa. See: <br>
 `public class BuscaEmpresa extends HttpServlet`
 
-doGet Method
-Now with our extended class
+## doGet Method
+Now with our extended class, let's rewrite our doGet Method, and delete the super.
+It is important to know the doGet Method. The parameters of the method are:
+* req: Paramenter that the user will make the request.
+* resp: Paramenter that the user will receive the reply.
+
+## Segue nossas linhas de códigos. Veja:
+
+
+
+
+
+_**One important note: **I had to manually configuration the JRE System Library. Where had to put to jre1.8.0.102._
+
