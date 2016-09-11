@@ -35,7 +35,7 @@ It is important to know the doGet Method. The parameters of the method are:
 
 ## Segue nossas linhas de códigos. Veja:
 
-<script src="https://gist.github.com/codenome/70d411588eac9dd6ecfcea1400432604.js"></script>
+https://gist.github.com/codenome/70d411588eac9dd6ecfcea1400432604
 
 
 
